@@ -15,7 +15,7 @@
 
     <main class="card">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 2026-06-18</p>
+      <p class="updated">Last updated: 2026-11-27</p>
 
       <p>This Privacy Policy explains how <strong>RiddleWick</strong> (the "App"), provided by
         <strong>Alex Naumov</strong> ("we", "us"), handles information when you use the App.
@@ -27,20 +27,27 @@
         <li>We collect <strong>anonymous usage analytics and crash diagnostics</strong> to understand how the App is used and to fix problems.</li>
         <li>We do <strong>not</strong> require an account, and we do <strong>not</strong> ask for your name, email, or other directly identifying information inside the App.</li>
         <li>We do <strong>not</strong> show advertising and do <strong>not</strong> track you across other apps or websites.</li>
+        <li>Apple or Google handles Plus payments. We verify your subscription independently of your analytics setting.</li>
         <li>You can <strong>turn analytics off</strong> at any time in <strong>Settings → Help improve RiddleWick</strong>.</li>
       </ul>
 
       <h2>Information we collect</h2>
       <p>When analytics is enabled, the App uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (provided by Google) to collect:</p>
       <ul>
-        <li><strong>Usage / interaction data</strong> — events such as app opens, screens viewed, which games are started and completed, difficulty, and similar in-app actions.</li>
+        <li><strong>Usage / interaction data</strong> — events such as app opens, screens viewed, which games are started and completed, difficulty, and similar in-app actions. Firebase Analytics may also collect purchase events that include the product, price, and currency.</li>
         <li><strong>Approximate, non-identifying technical data</strong> — device model, operating-system version, app version, language, and coarse region/country inferred from your IP address (your full IP address is not retained by us as an identifier).</li>
         <li><strong>Crash diagnostics</strong> — crash logs, error traces, and device state at the time of a crash, to diagnose stability issues.</li>
       </ul>
       <p>This data is <strong>not linked to your identity</strong> and is used only in aggregate. The App does <strong>not</strong> collect your contacts, photos, precise location, or advertising identifier (IDFA).</p>
 
+      <h2>RiddleWick Plus subscriptions</h2>
+      <p>Apple processes payments and payment details through your App Store account on iOS. Google processes them through your Google Play account on Android.</p>
+      <p>On iOS, the App uses Apple’s StoreKit to verify your subscription on your device. On Android, the App sends a Google Play purchase token over HTTPS to our verification service hosted on Google Cloud. The service uses the token with the Google Play Developer API to check whether your subscription is active, confirm its expiration date, and acknowledge new purchases when required.</p>
+      <p>Subscription verification runs regardless of your analytics setting.</p>
+
       <h2>How we use the information</h2>
       <ul>
+        <li>To verify and restore access to RiddleWick Plus.</li>
         <li>To understand which features and games are used, and to improve the App.</li>
         <li>To detect, diagnose, and fix crashes and bugs.</li>
         <li>To monitor overall, aggregate product performance.</li>
@@ -49,25 +56,27 @@
 
       <h2>Legal basis (EEA/UK users)</h2>
       <p>Where the GDPR applies, our processing of analytics and crash data relies on your <strong>consent</strong> (the in-app toggle) and on our <strong>legitimate interest</strong> in maintaining and improving a stable App. You may withdraw consent at any time via the in-app toggle.</p>
+      <p>We process subscription information as necessary to provide the Plus subscription you purchase.</p>
 
       <h2>Sharing and processors</h2>
-      <p>Analytics and crash data are processed by <strong>Google</strong> as our service provider (Firebase). We do <strong>not</strong> sell personal information and do <strong>not</strong> share it with third parties for their own marketing. Google processes the data on our behalf under its terms; see Google's privacy documentation for details on Firebase data handling.</p>
+      <p><strong>Google</strong> provides Firebase to process analytics and crash data and Google Cloud to host our Android subscription verification service. We do <strong>not</strong> sell personal information and do <strong>not</strong> share it with third parties for their own marketing. Google processes the data on our behalf under its terms; see Google's privacy documentation for details on Firebase data handling.</p>
 
       <h2>Data retention</h2>
       <p>Aggregated analytics and crash data are retained for a limited period in accordance with Firebase's default retention settings and then deleted or anonymized. Game progress, statistics, and settings are stored <strong>locally on your device</strong> and are removed when you delete the App.</p>
+      <p>Our verification service holds the Google Play purchase token in memory only for the time needed to handle the request. The App stores the last verified Plus expiration date on your device so you can use Plus offline until that date.</p>
 
       <h2>Your choices and rights</h2>
       <ul>
         <li><strong>Opt out of analytics:</strong> Settings → <em>Help improve RiddleWick</em> → off. When off, the App disables analytics and crash-data collection.</li>
         <li><strong>Local data:</strong> uninstalling the App removes all locally stored progress and settings.</li>
-        <li>Depending on your region (e.g. EEA/UK under GDPR, California under CCPA/CPRA), you may have rights to access, correct, or delete personal data, and to object to processing. Because the data we collect is anonymous and not linked to your identity, we may be unable to associate it with a specific individual; you can still contact us with any request (see below).</li>
+        <li>Depending on your region (e.g. EEA/UK under GDPR, California under CCPA/CPRA), you may have rights to access, correct, or delete personal data, and to object to processing. We may be unable to associate analytics or crash data with a specific individual. You can contact us with any request using the address below.</li>
       </ul>
 
       <h2>Children's privacy</h2>
       <p>RiddleWick is a general-audience puzzle app and is <strong>not directed to children under 13</strong> (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us.</p>
 
       <h2>International transfers</h2>
-      <p>Data processed by Firebase may be stored and processed on servers located outside your country. Where required, such transfers are carried out under appropriate safeguards by the service provider.</p>
+      <p>Data processed by Firebase may be stored and processed on servers located outside your country. Our Android subscription verification service processes requests in the United States. Where required, such transfers are carried out under appropriate safeguards by the service provider.</p>
 
       <h2>Changes to this policy</h2>
       <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above and posting the revised policy at this URL.</p>
